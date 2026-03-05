@@ -1,4 +1,11 @@
-28464872779861444
+28487911269308578
+5787834-1
+TE_5787834-1
+
+
+0
+6
+6
 AHEF-100
 BULK1
 
@@ -2841,6 +2848,20 @@ speaker CUI
 0
 2
 2
+C315C104K5R5TA
+CAPRR254W54L381T254H466B
+
+
+0
+2
+2
+CD74HCT245E
+N20
+
+CD74HCT245E 
+0
+20
+20
 Calibration_Scale
 Gauge_10mm_Type1_CopperTop
 Gauge, Massstab, 10mm, CopperTop, Type 1,
@@ -62222,6 +62243,34 @@ One digit LED 7 segment SA39-11 SC39-11 SA39-12 SC39-12
 0
 10
 10
+ECS-18-13-1X
+XTAL_ECS-18-13-1X
+
+
+0
+2
+2
+ECS_100A_100
+OSC_ECS-100A-100
+
+
+0
+4
+4
+EEUEB1J100SH
+CAPPRD250W50D500H1100
+
+
+0
+2
+2
+EEUFM1E471
+CAPPRD500W60D1000H1600
+
+
+0
+2
+2
 Ferrite_THT
 LairdTech_28C0236-0JW-10
 Ferrite, vertical, LairdTech 28C0236-0JW-10, https://assets.lairdtech.com/home/brandworld/files/28C0236-0JW-10.pdf, JW Miller core https://www.bourns.com/products/magnetic-products/j.w.-miller-through-hole-ferrite-beads-emi-filters
@@ -71833,6 +71882,13 @@ Yellow 5381 Series LED
 0
 2
 2
+MAX232CPE_
+DIP794W47P254L1943H457Q16
+
+
+0
+16
+16
 Module
 A20_OLINUXINO_LIME2
 A20 Olinuxino LIME2, 1.2GHz, 512-1024MB RAM, Micro-SD, NAND or eMMC, 1000Mbit Ethernet
@@ -95066,6 +95122,13 @@ Potentiometer vertical vishay
 0
 3
 3
+RDE5C2A220J0M1H03A
+CAP_RDE5C2A220J0M1H03A
+
+
+0
+2
+2
 RF
 Skyworks_SKY13575_639LF
 http://www.skyworksinc.com/uploads/documents/SKY13575_639LF_203270D.pdf
@@ -96361,6 +96424,13 @@ WiFi IEEE802.11 b/g/n
 0
 44
 44
+RNC55H1002FMRE7
+RESAD1081W64L635D269
+
+
+0
+2
+2
 Relay_SMD
 Relay_2P2T_10x6mm_TE_IMxxG
 Signal Relay, 10x6mm, 2 Form C, Gull Wings, https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7F108-98001%7FZ.1%7Fpdf%7FEnglish%7FENG_DS_108-98001_Z.1.pdf
@@ -98685,6 +98755,20 @@ rotary encoder illuminated switch vertical
 0
 9
 8
+SN74HCT08N
+DIP794W45P254L1969H508Q14
+
+
+0
+14
+14
+SN74HCT244NG4
+DIP254P762X508-20
+
+
+0
+20
+20
 SST39SF040-70-4C-PHE
 DIP1556W56P254L4191H508Q32N
 <b>32-pdip-PH-3</b><br>
@@ -105608,6 +105692,13 @@ TL16C550CN
 0
 40
 40
+TL2203EE
+SW_TL2203EE
+
+
+0
+6
+6
 TerminalBlock
 TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm
 terminal block MaiXu MX126-5.0-02P, 2 pins, pitch 5mm, size 10.5x7.8mm, drill diameter 1.3mm, pad diameter 2.8mm, https://www.lcsc.com/datasheet/lcsc_datasheet_2309150913_MAX-MX126-5-0-03P-GN01-Cu-S-A_C5188435.pdf, script-generated using https://gitlab.com/kicad/libraries/kicad-footprint-generator/-/tree/master/scripts/TerminalBlock_MaiXu
